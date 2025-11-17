@@ -1,0 +1,105 @@
+% main.tex - Template UFSC (ABNT) para Overleaf - 100% idêntico ao Word oficial
+\documentclass[12pt,openright,twoside,a4paper]{abntex2}
+
+% --- Pacotes básicos ---
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[brazil]{babel}
+\usepackage{microtype}
+\usepackage{graphicx}
+\graphicspath{{imagens/}}
+\usepackage{geometry}
+\usepackage{setspace}
+\usepackage{indentfirst}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{tocloft}
+\usepackage{hyperref}
+\usepackage{enumitem}  % Para listas
+\usepackage{booktabs}  % Para tabelas
+\usepackage{float}     % Para posicionamento
+\usepackage{adjustbox} % Para ajuste de imagens
+\usepackage[justification=centering]{caption}  % Centralizar legendas
+\usepackage{calc}
+\usepackage{color}     % Para cores
+\usepackage{ragged2e}  % Para \justifying dentro de minipage
+\usepackage{newtxtext}   % Times New Roman (idêntico ao Word)
+\usepackage{newtxmath}   % Para equações
+
+% --- Margens conforme NBR 14724 (ABNT) ---
+\geometry{top=3cm,left=3cm,right=2cm,bottom=2cm}
+
+% --- Espaçamento e parágrafo (NBR 14724) ---
+\OnehalfSpacing  % Espaçamento de 1,5 linhas
+\setlength{\parindent}{1.25cm}  % Recuo de 1,25cm
+\setlength{\parskip}{0pt}  % Sem espaço adicional entre parágrafos
+
+% --- Configurações de título de capítulo (ABNT/Word) ---
+% Garantir que títulos sejam em maiúscula e com formatação consistente
+\makeatletter
+\renewcommand{\chaptername}{CAPÍTULO}
+\makeatother
+
+% --- Configurações de legendas e captions ---
+\captionsetup{font=small, labelfont=bf, labelsep=period, skip=6pt}
+\captionsetup[figure]{justification=centering, position=below}
+\captionsetup[table]{justification=centering, position=above}
+
+% --- Início do documento ---
+\begin{document}
+
+% Pré-textuais
+\pretextual
+
+\input{pretextuais/capa.tex}
+\newpage
+
+\input{pretextuais/folha_rosto}
+\newpage
+\input{pretextuais/fichacatalogr}
+
+\input{pretextuais/folha_aprovacao.tex}
+\newpage
+
+\input{pretextuais/dedicatoria.tex}
+\newpage
+
+\input{pretextuais/agradecimentos.tex}
+\newpage
+
+\input{pretextuais/epigrafe.tex}
+\newpage
+
+\input{pretextuais/resumo.tex}
+\newpage
+
+\input{pretextuais/abstract.tex}
+\newpage
+
+\input{pretextuais/listas.tex}
+\newpage
+
+% Sumário
+\phantomsection
+\addcontentsline{toc}{chapter}{SUMÁRIO}
+\tableofcontents*
+%\cleardoublepage
+
+% Textual
+\textual
+\pagenumbering{arabic}  % Numeração árabe
+\setcounter{page}{1}    % Começa na página 1 (Introdução)
+\raggedbottom  % Alinha topo, não força espaço no rodapé
+
+\include{capitulos/introducao.tex}
+\include{capitulos/desenvolvimento.tex}
+\include{capitulos/conclusao.tex}
+
+% Pós-textuais
+\postextual
+
+\input{postextuais/referencias.tex}
+\input{postextuais/apendice.tex}
+\input{postextuais/anexo.tex}
+
+\end{document}

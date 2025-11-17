@@ -1,0 +1,109 @@
+% config.tex - Arquivo centralizado de configurações
+% Este arquivo contém todas as definições de formatação do template
+% Para modificar a aparência do documento, altere os valores aqui
+
+% ============================================================
+% SEÇÃO 1: CONFIGURAÇÕES DE PÁGINA E MARGENS (ABNT NBR 14724)
+% ============================================================
+
+% Margens (em cm): superior, esquerda, inferior, direita
+\geometry{top=3cm,left=3cm,right=2cm,bottom=2cm}
+
+% ============================================================
+% SEÇÃO 2: ESPAÇAMENTO E PARÁGRAFO
+% ============================================================
+
+% Espaçamento entre linhas (OnehalfSpacing = 1,5 linhas)
+\OnehalfSpacing
+
+% Recuo de primeira linha do parágrafo (1,25cm conforme ABNT)
+\setlength{\parindent}{1.25cm}
+
+% Espaçamento vertical entre parágrafos (0 = sem espaço extra)
+\setlength{\parskip}{0pt}
+
+% Alinhar topo, não força preenchimento no rodapé
+\raggedbottom
+
+% ============================================================
+% SEÇÃO 3: TIPOGRAFIA E FONTES
+% ============================================================
+
+% Fonte principal: Times New Roman (via newtxtext)
+% Já definido nos pacotes: \usepackage{newtxtext}
+
+% Tamanho padrão de fonte: 12pt (definido na classe abntex2)
+
+% ============================================================
+% SEÇÃO 4: LEGENDAS (FIGURAS E TABELAS)
+% ============================================================
+
+% Configuração geral de legendas
+\captionsetup{
+    font=small,           % Fonte pequena
+    labelfont=bf,         % Rótulo em negrito
+    labelsep=period,      % Separador: ponto
+    skip=6pt              % Espaço antes/depois da legenda
+}
+
+% Legendas de FIGURAS (posicionadas ABAIXO)
+\captionsetup[figure]{
+    justification=centering,  % Centralizada
+    position=below            % Abaixo da imagem
+}
+
+% Legendas de TABELAS (posicionadas ACIMA)
+\captionsetup[table]{
+    justification=centering,  % Centralizada
+    position=above            % Acima da tabela
+}
+
+% ============================================================
+% SEÇÃO 5: TÍTULOS DE CAPÍTULOS
+% ============================================================
+
+% Garante que títulos sejam em MAIÚSCULAS
+\makeatletter
+\renewcommand{\chaptername}{CAPÍTULO}
+\makeatother
+
+% ============================================================
+% SEÇÃO 6: CORES (Para sinalizações do template)
+% ============================================================
+
+% Amarelo para elementos opcionais/obrigatórios
+% Uso: {\color{yellow}\small [Texto aqui]}
+% Remova todos os textos amarelos ao final do documento
+
+% ============================================================
+% SEÇÃO 7: LISTAS (Enumeradas e com Marcadores)
+% ============================================================
+
+% Configurado via \usepackage{enumitem}
+% Exemplo de uso:
+% \begin{enumerate}[label=\alph*), leftmargin=1.5em]
+%     \item Primeiro item
+%     \item Segundo item
+% \end{enumerate}
+
+% ============================================================
+% SEÇÃO 8: TABELAS
+% ============================================================
+
+% Configurado via \usepackage{booktabs}
+% Use \toprule, \midrule, \bottomrule ao invés de \hline
+
+% ============================================================
+% NOTAS DE PERSONALIZAÇÃO
+% ============================================================
+
+% Para aumentar/diminuir espaçamento entre capítulos:
+% Edite a classe abntex2 ou use \vspace{} apropriadamente
+
+% Para alterar tamanho das figuras:
+% Modifique [width=X\textwidth] em cada \includegraphics
+
+% Para usar diferentes espaçamentos em seções específicas:
+% Use \SingleSpacing, \OnehalfSpacing, ou \DoubleSpacing temporariamente
+
+% ============================================================

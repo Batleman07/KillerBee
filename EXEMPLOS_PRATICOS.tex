@@ -1,0 +1,349 @@
+% EXEMPLOS_PRATICOS.tex
+% Arquivo com exemplos de uso prático para o template
+% Copie e adapte conforme sua necessidade
+
+% ============================================================
+% SEÇÃO 1: ESTRUTURA DE CAPÍTULOS E SEÇÕES
+% ============================================================
+
+% CAPÍTULO PRINCIPAL
+\chapter{TÍTULO DO CAPÍTULO}
+
+% SEÇÃO
+\section{TÍTULO DA SEÇÃO}
+
+Texto da seção...
+
+% SUBSEÇÃO
+\subsection{Título da Subseção}
+
+Texto da subseção...
+
+% SUBSUBSEÇÃO (se necessário)
+\subsubsection{Título da Subsubseção}
+
+Texto da subsubseção...
+
+% ============================================================
+% SEÇÃO 2: PARÁGRAFOS E ESPAÇAMENTOS
+% ============================================================
+
+% Parágrafo normal (começa automaticamente com recuo de 1,25cm)
+Este é um parágrafo normal. Ele terá recuo automático na primeira linha,
+espaçamento de 1,5 linhas e será justificado.
+
+% Parágrafo sem recuo (use quando necessário)
+\noindent Este parágrafo não terá recuo. Use principalmente após figuras/tabelas.
+
+% Espaço vertical (quando necessário)
+\vspace{0.5cm}
+
+Novo parágrafo após espaço adicional.
+
+% ============================================================
+% SEÇÃO 3: LISTAS E ENUMERAÇÕES
+% ============================================================
+
+% LISTA COM LETRAS (a, b, c)
+\begin{enumerate}[label=\alph*), leftmargin=1.5em]
+    \item Primeiro item
+    \item Segundo item
+    \item Terceiro item
+\end{enumerate}
+
+% LISTA COM NÚMEROS (1, 2, 3)
+\begin{enumerate}
+    \item Primeiro item
+    \item Segundo item
+    \item Terceiro item
+\end{enumerate}
+
+% LISTA COM MARCADORES (•)
+\begin{itemize}
+    \item Primeiro ponto
+    \item Segundo ponto
+    \item Terceiro ponto
+\end{itemize}
+
+% LISTA ANINHADA
+\begin{enumerate}
+    \item Ponto principal 1
+    \begin{itemize}
+        \item Subponto 1.1
+        \item Subponto 1.2
+    \end{itemize}
+    \item Ponto principal 2
+\end{enumerate}
+
+% ============================================================
+% SEÇÃO 4: CITAÇÕES E REFERÊNCIAS
+% ============================================================
+
+% CITAÇÃO CURTA (até 3 linhas) - dentro do texto
+Conforme Silva (2020, p. 45), "esta é uma citação curta entre aspas".
+
+% CITAÇÃO INDIRETA (sem aspas, mas com referência)
+Estudos demonstram que o método é eficaz (SILVA, 2020).
+
+% CITAÇÃO DIRETA LONGA (mais de 3 linhas) - bloco recuado
+\begin{quote}
+    Esta é uma citação longa que ocupa mais de três linhas e deve ser 
+    apresentada como um bloco recuado, com espaçamento simples e fonte 
+    pequena, em conformidade com a NBR 10520. Ela demonstra como formatar 
+    citações extensas no seu trabalho acadêmico.
+\end{quote}
+
+% MÚLTIPLAS FONTES
+Conforme diversos autores (SILVA, 2020; SANTOS, 2021; OLIVEIRA, 2022).
+
+% ============================================================
+% SEÇÃO 5: FIGURAS
+% ============================================================
+
+% FIGURA SIMPLES
+\begin{figure}[!h]
+    \centering
+    \includegraphics[width=0.8\textwidth]{imagens/sua-imagem.png}
+    \caption{Título descritivo da figura}
+    \label{fig:identificador_unico}
+\end{figure}
+
+% Referência no texto:
+Conforme apresentado na \autoref{fig:identificador_unico}, ...
+
+% FIGURA COM FONTE
+\begin{figure}[!h]
+    \centering
+    \includegraphics[width=0.7\textwidth]{imagens/grafico.png}
+    \caption{Resultado do experimento}
+    \label{fig:resultado_1}
+    
+    Fonte: Dados coletados em 2024.
+\end{figure}
+
+% DUAS FIGURAS LADO A LADO
+\begin{figure}[!h]
+    \centering
+    \begin{subfigure}{0.45\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{imagens/figura1.png}
+        \caption{Primeira figura}
+        \label{fig:sub1}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.45\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{imagens/figura2.png}
+        \caption{Segunda figura}
+        \label{fig:sub2}
+    \end{subfigure}
+    \caption{Comparação entre duas situações}
+    \label{fig:comparacao}
+\end{figure}
+
+Conforme demonstrado nas \autoref{fig:sub1} e \autoref{fig:sub2}, ...
+
+% ============================================================
+% SEÇÃO 6: TABELAS
+% ============================================================
+
+% TABELA SIMPLES (dados numéricos)
+\begin{table}[!h]
+    \centering
+    \caption{Dados coletados durante o experimento}
+    \label{tab:dados_experimentais}
+    
+    \begin{tabular}{l c c c}
+        \hline
+        \textbf{Parâmetro} & \textbf{Valor 1} & \textbf{Valor 2} & \textbf{Unidade} \\
+        \hline
+        Temperatura & 25,4 & 26,1 & °C \\
+        Pressão & 101,3 & 101,5 & kPa \\
+        Velocidade & 12,7 & 13,2 & m/s \\
+        \hline
+    \end{tabular}
+    
+    Fonte: Medições próprias.
+\end{table}
+
+% Referência:
+A \autoref{tab:dados_experimentais} apresenta os valores medidos.
+
+% TABELA COM TEXTO LONGO
+\begin{table}[!h]
+    \centering
+    \caption{Resumo dos tratamentos aplicados}
+    \label{tab:tratamentos}
+    
+    \begin{tabular}{p{3cm} p{4cm} p{4cm}}
+        \hline
+        \textbf{Tratamento} & \textbf{Descrição} & \textbf{Resultado} \\
+        \hline
+        Controle & Sem nenhuma intervenção & Baseline estabelecido \\
+        Tratamento A & Aplicação de método X & Melhoria de 20\% \\
+        Tratamento B & Aplicação de método Y & Melhoria de 35\% \\
+        \hline
+    \end{tabular}
+    
+    Fonte: Análise dos autores.
+\end{table}
+
+% ============================================================
+% SEÇÃO 6B: QUADROS (Novo!)
+% ============================================================
+
+% QUADRO SIMPLES (informação conceitual/textual)
+\begin{figure}[!h]
+    \centering
+    \caption{Conceitos principais da pesquisa}
+    \label{quadro:conceitos}
+    
+    \begin{tabular}{|p{3cm}|p{8cm}|}
+        \hline
+        \textbf{Conceito} & \textbf{Definição} \\
+        \hline
+        Pesquisa Qualitativa & Abordagem que busca compreender fenômenos em profundidade \\
+        \hline
+        Pesquisa Quantitativa & Abordagem que utiliza números e análise estatística \\
+        \hline
+        Metodologia & Conjunto de métodos e procedimentos para executar a pesquisa \\
+        \hline
+    \end{tabular}
+    
+    Fonte: Elaboração do autor.
+\end{figure}
+
+% Referência ao quadro:
+Conforme apresentado no \autoref{quadro:conceitos}, ...
+
+% QUADRO COMPLEXO: MATRIZ (Cronograma, SWOT, etc)
+\begin{figure}[!h]
+    \centering
+    \caption{Cronograma de execução do projeto}
+    \label{quadro:cronograma}
+    
+    \begin{tabular}{|p{3cm}|c|c|c|c|}
+        \hline
+        \textbf{Atividade} & \textbf{Mês 1} & \textbf{Mês 2} & \textbf{Mês 3} & \textbf{Mês 4} \\
+        \hline
+        Revisão da literatura & X & X &  &  \\
+        \hline
+        Coleta de dados &  & X & X &  \\
+        \hline
+        Análise e processamento &  &  & X & X \\
+        \hline
+        Redação final &  &  &  & X \\
+        \hline
+    \end{tabular}
+    
+    Fonte: Cronograma do projeto.
+\end{figure}
+
+% Referência:
+O \autoref{quadro:cronograma} apresenta o planejamento temporal das atividades.
+
+% ============================================================
+% SEÇÃO 7: EQUAÇÕES E FÓRMULAS
+% ============================================================
+
+% EQUAÇÃO SIMPLES (sem numeração)
+A fórmula básica é $E = mc^2$, onde $E$ é energia, $m$ é massa e $c$ é a velocidade da luz.
+
+% EQUAÇÃO DESTACADA (sem numeração)
+\begin{equation*}
+    F = ma
+\end{equation*}
+
+% EQUAÇÃO NUMERADA (com referência)
+\begin{equation}
+    V = \frac{4}{3}\pi r^3
+    \label{eq:volume_esfera}
+\end{equation}
+
+Conforme a \autoref{eq:volume_esfera}, o volume é...
+
+% MÚLTIPLAS EQUAÇÕES ALINHADAS
+\begin{align}
+    \text{Área do triângulo} &= \frac{base \times altura}{2} \label{eq:triangulo} \\
+    \text{Perímetro} &= base + altura + hipotenusa \label{eq:perimetro}
+\end{align}
+
+% ============================================================
+% SEÇÃO 8: FORMATAÇÃO DE TEXTO
+% ============================================================
+
+% NEGRITO
+Este texto está \textbf{em negrito}.
+
+% ITÁLICO
+Este texto está \textit{em itálico}.
+
+% NEGRITO E ITÁLICO
+Este texto está \textbf{\textit{em negrito e itálico}}.
+
+% PEQUENAS MAIÚSCULAS
+Este texto está em \textsc{pequenas maiúsculas}.
+
+% TACHADO (se necessário)
+Este texto está \sout{tachado}.
+
+% SUBLINHADO
+Este texto está \underline{sublinhado}.
+
+% ============================================================
+% SEÇÃO 9: NOTAS DE RODAPÉ
+% ============================================================
+
+Este é um texto com uma nota de rodapé\footnote{Texto da nota de rodapé}.
+
+% ============================================================
+% SEÇÃO 10: HIPERLINKS E REFERÊNCIAS
+% ============================================================
+
+% LINK EXTERNO
+Visite o \href{https://www.ufsc.br}{site da UFSC}.
+
+% EMAIL
+Entre em contato pelo \href{mailto:exemplo@ufsc.br}{email}.
+
+% REFERÊNCIA A SEÇÃO
+Conforme discutido na \autoref{sec:metodos}, ...
+
+% REFERÊNCIA A PÁGINA
+Veja a página \pageref{fig:resultado} para visualizar a figura.
+
+% ============================================================
+% SEÇÃO 11: CAIXAS E DESTAQUE
+% ============================================================
+
+% PARÁGRAFO EM CAIXA CINZA (requer \usepackage{tcolorbox})
+% \begin{tcolorbox}
+%     Este é um parágrafo destacado em uma caixa.
+% \end{tcolorbox}
+
+% CITAÇÃO DESTACADA
+\begin{quote}
+    \textit{"Uma verdade sem contexto é uma meia verdade."}
+\end{quote}
+
+% ============================================================
+% SEÇÃO 12: OBSERVAÇÕES IMPORTANTES
+% ============================================================
+
+% Para adicionar uma observação importante:
+\begin{itemize}
+    \item \textbf{Atenção}: Verifique todas as referências cruzadas.
+    \item \textbf{Importante}: Mantenha consistência na numeração de figuras.
+    \item \textbf{Lembre-se}: Compile 3 vezes para atualizar índices.
+\end{itemize}
+
+% ============================================================
+% NOTAS FINAIS
+% ============================================================
+
+% Ao usar estes exemplos:
+% 1. Copie apenas o código que precisa
+% 2. Substitua [imagens/sua-imagem.png] pelo caminho real
+% 3. Adapte [label] para nomes únicos e descritivos
+% 4. Sempre referencie figuras/tabelas no texto com \autoref{}
+% 5. Mantenha formatação consistente com o resto do documento

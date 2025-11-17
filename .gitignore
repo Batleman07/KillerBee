@@ -1,0 +1,34 @@
+# Arquivos LaTeX compilados
+*.pdf
+*.aux
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Backup e temporários
+*.bak
+*.backup
+*.tmp
+*~
+
+# IDEs
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.swp
+
+# Diretórios específicos (não rastrear)
+/imagens/.placeholder  # Manter pasta mas ignorar conteúdo específico
